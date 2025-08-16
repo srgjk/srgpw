@@ -1,0 +1,10 @@
+package testcases;
+
+public class Testcase1 {
+	
+	@Test
+	public void doLogin() {
+		System.out.println("Executing login test");
+
+}
+}
